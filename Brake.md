@@ -32,6 +32,8 @@ The new PolySync brake shield is undergoing testing and validation. Board design
 
 ### Parts
 
+[Parts required for brake subsystem](https://github.com/cotos/OSCC/wiki/Parts-List#parts-for-brake-subsystem)
+
 | Part          | Price  |
 | ------------- | -----:|
 | 04-09 Prius Brake actuator with wiring pigtail (Junkyard or eBay)     | ~$200.00 |
