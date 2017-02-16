@@ -2,7 +2,7 @@
 
 The throttle system of the Kia Soul is an Electric Throttle Control (ETC) system. Instead of a mechanical cable linkage between the throttle body and the accelerator pedal, there is a position sensor on the accelerator pedal and a motorized throttle body.
 
-[[https://github.com/PolySync/SelfDrivingSoul/blob/master/img/throttle_detail_stock.png|alt=Stock Throttle Wiring]]
+[[https://github.com/PolySync/oscc/blob/master/assets/throttle_detail_stock.png|alt=Stock Throttle Wiring]]
 
 # Control
 
@@ -20,18 +20,18 @@ The new PolySync throttle/steering shield is undergoing testing and validation. 
 
 | Part          | Price  |
 | ------------- | -----:|
-| [[Arduino Uno|https://www.seeedstudio.com/CANBUS-Shield-V12-p-2256.html]]      | $24.95 |
+| [[Arduino Uno|https://www.arduino.cc/en/Main/arduinoBoardUno]]      | $24.95 |
 | [[PolySync Steering/Throttle Shield R0|http://www.oscci.io]]      | TBD |
 
 ### Assembly
 1. Print [[the dash enclosure|https://github.com/PolySync/OSCC/blob/master/3d_models/dash_enclosure/STC_housing.STL]] if you haven't yet.
 2. Screw the Arduino Uno to the enclosure.
-3. Press the steering control board onto the Arduino.
+3. Press the sensor interface board onto the Arduino.
 4. Upload the firmware to the controller.
 
 ### Installation
 
-[[https://github.com/PolySync/SelfDrivingSoul/blob/master/img/throttle_detail.png|alt=Throttle Wiring]]
+[[https://github.com/PolySync/oscc/blob/master/assets/throttle_detail.png|alt=Throttle Wiring]]
 
 1. Cut the **blue** and **green** wires coming from the APS.
 2. Splice matching color wires onto the 4 new wire ends to lengthen each wire.
