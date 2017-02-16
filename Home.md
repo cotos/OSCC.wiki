@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Welcome to the OSCC wiki!
-=======
 <img src="https://github.com/PolySync/OSCC/blob/master/assets/oscc_logo_title.png">
 
 
@@ -30,4 +27,3 @@ PolySync is working on creating Arduino shields that provide all the function ne
 ### - [[Brake|brake]]
 ### - [[CAN Gateway & Control CAN|CAN-Gateway-&-Control-CAN]]
 ### - [[Power Distribution|power-distribution]]
->>>>>>> PolySync/master
