@@ -65,15 +65,15 @@ The wiring harness for the torque sensor can be easily spliced onto in order to 
 
 # Steering Safety Diagnostics
 
-The Open Source Car Control Project has some specific safety features that are incorporated into the embedded source code.  These are mostly in the form of software diagnostics that check to see if the various hardware components in the system are working correctly.  The steering module contains software diagnostics that can disable the OSCC steering module and return control to the driver in the event of any perceived failure.
+The Open Source Car Control Project has specific safety features that are incorporated into the embedded source code.  These are mostly in the form of software diagnostics that check to see if the various hardware components in the system are working correctly.  The steering module contains software diagnostics that can disable the OSCC steering module and return control to the driver in the event of any perceived failure.
 
 The OSCC modules are not automotive-grade hardware.  The automotive safety specification (ISO 26262) allows for the use of of software diagnostics to determine that the hardware is still functioning correctly. By testing the inputs and outputs of the OSCC steering module, the diagnostic can detect operational faults and disable the steering module to return control to the driver.
 
 ## Digital-to-Analog Converter Diagnostics
 
 * DAC = Digital-to-Analog Converter
-* Inside the microprocessor, there is no method or means to determine that a   DAC is working correctly
-* In order to prove the DAC is working correctly, the OSCC DAC output is wired into a "feedback" Analog-to-Digital Converter (ADC) so the output voltage can be checked.  Each DAC is wired into an existing spare ADC on the OSCC   board.
+* Inside the microprocessor, there is no method or means to determine that a DAC is working correctly
+* In order to prove the DAC is working correctly, the OSCC DAC output is wired into a "feedback" Analog-to-Digital Converter (ADC) so the output voltage can be checked.  Each DAC is wired into an existing spare ADC on the OSCC board.
 
 [[images/dac_diagnostics.png|alt="DAC Diagnostics"]]
 
