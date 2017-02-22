@@ -19,7 +19,25 @@ A new network of controllers will be created that communicate via a CAN bus, cal
 
 PolySync is working on creating Arduino shields that provide all the function needed for interfacing with the steering, throttle, and brake system. Check back soon for schematics and board layouts! 
 
+# Safety disclaimer
 
+**_Safety is your responsibility._**  This is a fun technical automotive project, but the fun ends quickly if you or someone gets hurt.  Take a minute to review these safety warnings and our disclaimer.
+
+## Project safety is your responsibility
+* Always wear appropriate safety gear.
+* Make sure you have adequate skills and experience to construct the project.
+* Make sure you know how to properly use all equipment.
+* Keep in mind that the tools and electricity you are exposed to in this project is dangerous. Use appropriate precautions and safety gear.
+* This project is not intended for children.
+
+## Part and Material handling is your responsibility
+* Parts and materials associated with this project may require special handling, precautions, and safety gear to avoid injury. For instance, they may have sharp, rough edges that can cause harm if not handled appropriately, or be small enough to pose a choking hazard for children and pets.
+* Wear appropriate safety gear when handling parts and materials, and use caution.
+* Keep all parts out of reach of children and pets.
+
+## Final product use is your responsibility
+* If you build this project from either your own parts or one of our parts kits we do not guarantee the fitness or safety of the final product resulting from the project.
+* Products assembled by PolySync are carefully built and inspected to meet our high standards. We stand behind the quality of products we assemble. If there is a problem with a product we assembled, please contact us so we can do our best to fix the problem. Use of the product is still your responsibility.
 
 ### - [[Overview|overview]]
 ### - [[Steering|steering]]
