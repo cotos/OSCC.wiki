@@ -37,7 +37,7 @@ PolySync is working on creating Arduino shields that provide all the function ne
 
 ## Final product use is your responsibility
 * If you build this project from either your own parts or one of our parts kits we do not guarantee the fitness or safety of the final product resulting from the project.
-* Products assembled by PolySync are carefully built and inspected to meet our high standards. We stand behind the quality of products we assemble. If there is a problem with a product we assembled, please contact us so we can do our best to fix the problem. Use of the product is still your responsibility.
+* Products assembled by PolySync are carefully built and inspected to meet our high standards. We stand behind the quality of products we assemble. If there is a problem with a product we assembled, please contact us at [help@polysync.io](mailto:help@polysync.io) so we can do our best to fix the problem. Use of the product is still your responsibility.
 
 ### - [[Overview|overview]]
 ### - [[Steering|steering]]
