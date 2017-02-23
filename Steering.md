@@ -63,3 +63,37 @@ The wiring harness for the torque sensor can be easily spliced onto in order to 
 
 # Resources & Further Reading
 - [[Torque Sensor Response|https://github.com/PolySync/OSCC/blob/master/vehicle_info/kia_soul_ps/steering/torque_sensor_spoof.ods]]
+
+# Steering Safety Diagnostics
+
+The Open Source Car Control Project has specific safety features that are incorporated into the embedded source code.  These are mostly in the form of software diagnostics that check to see if the various hardware components in the system are working correctly.  The steering module contains software diagnostics that can disable the OSCC steering module and return control to the driver in the event of any perceived failure.
+
+The OSCC modules are not automotive-grade hardware.  The automotive safety specification (ISO 26262) allows for the use of of software diagnostics to determine that the hardware is still functioning correctly. By testing the inputs and outputs of the OSCC steering module, the diagnostic can detect operational faults and disable the steering module to return control to the driver.
+
+## Digital-to-Analog Converter Diagnostics
+
+* DAC = Digital-to-Analog Converter
+* Inside the microprocessor, there is no method or means to determine that a DAC is working correctly
+* In order to prove the DAC is working correctly, the OSCC DAC output is wired into a "feedback" Analog-to-Digital Converter (ADC) so the output voltage can be checked.  Each DAC is wired into an existing spare ADC on the OSCC board.
+
+[[images/dac_diagnostics.png|alt="DAC Diagnostics"]]
+
+
+* The DAC Diagnostic software uses the following process-flow:
+ * The diagnostic runs periodically, approximately every 250ms or every 5th iteration of the steering control loop
+ * Read the value written to the DAC via the feedback ADC
+ * Compare the values read from the ADC to the original values written to the DAC
+ * If the values from the ADC are within range (currently 96mV) of the DAC output, then the DAC and the ADC can be considered as working correctly
+ * If the values read from the ADC are not within range, then there is something wrong and the DAC Diagnostic software disables the control immediately
+
+## Hardware Limitations
+
+* The values read from the ADC must be sufficiently delayed from the original write to the DAC because of the time that it takes for each of the hardware units to execute
+ * The DAC takes 4.5 uS to generate the output voltage after the value is written to the DAC register
+ * The ADC takes 260 uS when the read on the ADC register occurs
+   * The read of the ADC register is a synchronous read
+   * The majority of the delay associated with executing the diagnostics is waiting for analog reads to complete
+   * It is important to understand that there can be issues associated with voltage stabilization that can cause delays in determining when to read the ADC register
+   * Because there is plenty of time available in the current steering control loop, the feedback ADC is being read at the end of the loop
+
+
