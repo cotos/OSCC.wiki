@@ -5,5 +5,5 @@
  * [[Steering|Steering]]
  * [[Throttle|Throttle]]
  * [[Brake|Brake]]
- * [[Parts List|Parts-List]]
+ * [[System Drawings|Parts-List]]
 
