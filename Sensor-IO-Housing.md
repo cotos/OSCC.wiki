@@ -31,5 +31,5 @@ TBD Bill Of Materials will be completed soon
 
 
 
-### 2. Appendix 1 {#migrate}
+### [Appendix 1]{#migrate}
 [[https://github.com/PolySync/OSCC/blob/master/assets/system.png|alt=System Overview]]
