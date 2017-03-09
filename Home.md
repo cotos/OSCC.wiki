@@ -9,7 +9,7 @@ OSCC was created to give everyone the opportunity to build their own development
 
 This wiki will guide you through the process, acting as the main source of documentation for engineers, developers and seasoned hobbyists working on the OSCC project. 
 
-_A seasoned hobbyist should have the ability to run wires in the car, crimp and solder wires, create mounting platforms for hardware, fabricate mounting brackets and drill holes and install fasteners to secure the mounting brackets._
+_You should have the ability to run wires in the car, crimp and solder wires, create mounting platforms for hardware, fabricate mounting brackets and drill holes and install fasteners to secure the mounting brackets._
 
 # Introduction
 
