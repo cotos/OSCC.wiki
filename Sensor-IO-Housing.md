@@ -27,6 +27,10 @@ TBD Bill Of Materials will be completed soon
 3. Connect The ten 18” wires to the sensor IO boards
    * Wire color locations are documented in the overview drawing in [Appendix 1](Sensor-IO-Housing#appendix-1). Refer to the OSCC Steering Module and OSCC Throttle Module.
 
+[[images/test-fit-sensorIO.jpg|alt="Test fit sensor IO board]]
+
+4. Test fit Arduino Uno to the sensor IO board.  You will need to do this after the Arduino Uno boards are screwed into the sensor IO housing.
+
 
 
 
