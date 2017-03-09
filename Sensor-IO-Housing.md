@@ -25,11 +25,11 @@ TBD Bill Of Materials will be completed soon
 [[images/sensorIO-tenWires.jpg|alt="Connect ten wires to Sensor IO boards"]]
 
 3. Connect The ten 18” wires to the sensor IO boards
-   * Wire color locations are documented in the overview drawing in [Appendix 1](). Refer to the OSCC Steering Module and OSCC Throttle Module.
+   * Wire color locations are documented in the overview drawing in [Appendix 1](#appendix1). Refer to the OSCC Steering Module and OSCC Throttle Module.
 
 
 
 
 
-### [Appendix 1]{#migrate}
+### Appendix 1 {#appendix1}
 [[https://github.com/PolySync/OSCC/blob/master/assets/system.png|alt=System Overview]]
