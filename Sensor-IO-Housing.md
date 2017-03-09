@@ -32,4 +32,5 @@ TBD Bill Of Materials will be completed soon
 
 
 ### Appendix 1 {#appendix1}
+
 [[https://github.com/PolySync/OSCC/blob/master/assets/system.png|alt=System Overview]]
