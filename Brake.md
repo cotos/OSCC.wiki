@@ -32,8 +32,6 @@ The new PolySync brake shield is undergoing testing and validation. Board design
 
 ### Parts
 
-[Parts required for brake subsystem](https://github.com/cotos/OSCC/wiki/Parts-List#parts-for-brake-subsystem)
-
 | Part          | Price  |
 | ------------- | -----:|
 | 04-09 Prius Brake actuator with wiring pigtail (Junkyard or eBay)     | ~$200.00 |
@@ -60,7 +58,7 @@ The actuator wiring pigtail has many leads and can be confusing at first glance.
 1. Print [[the enclosure|https://github.com/PolySync/OSCC/tree/master/3d_models/brake_enclosure]] and enclosure lid.
 2. Screw the Arduino Uno to the enclosure.
 3. Press the actuator control board onto the Arduino.
-[[https://github.com/cotos/OSCC/blob/devel/assets/actuator_control_board-v_1.0.0.jpg|alt=Acuator Control Board]]
+[[images/actuator_control_board-v_1.0.0.jpg|alt=Acuator Control Board]]
 4. Lengthen the leads on the pigtail if necessary.
 5. Feed the wires from the pigtail through the enclosure and attach them to the board using the screw terminals.
 6. Run four wires through the enclosure and attach them to stop light switch screw terminals.
