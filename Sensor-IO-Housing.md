@@ -26,25 +26,20 @@ TBD Bill Of Materials will be completed soon
 
 3. Connect The ten 18” wires to the sensor IO boards
    * Wire color locations are documented in the overview drawing in [Appendix 1](Sensor-IO-Housing#appendix-1). Refer to the OSCC Steering Module and OSCC Throttle Module.
-
 [[images/test-fit-sensorIO.jpg|alt="Test fit sensor IO board]]
 
 4. Test fit Arduino Uno to the sensor IO board.  You will need to do this after the Arduino Uno boards are screwed into the sensor IO housing.
-
 [[images/sensor_housing_with_arduino.jpg|alt="Sensor housing with Arduino boards]]
 
 5. Screw in the three arduino Uno boards to the housing
 6. Connect the two CAN-BUS boards together
-
 [[images/sensor_housing_with_all_boards.jpg|alt="Sensor housing with all boards]]
 
 7. Attach the sensor IO boards to the outer Arduino Uno boards.  The CAN-BUS boards to the middle Arduino Uno board.
 8. Route 18” of twisted pair and the 24” lengths of Red and Black wire through the round opening of the sensor IO housing.
-
 [[images/sensor_housing_with_wire-grommet.jpg|alt="Sensor housing with wire grommet]]
 
 9. Affix the wire grommet to the sensor IO housing
-
 [[images/sensor_housing_with_4-and-6-twisted.jpg|alt="Sensor housing with 4" and 6" twisted pair]]
 [[images/sensor_housing_with_wire_to-CAN-Steering-Throttle.jpg|alt="Sensor housing wiring to CAN, Steering and Throttle]]
 
