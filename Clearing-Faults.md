@@ -6,11 +6,11 @@ The first step is to make sure you correct whatever caused the hard fault in the
 
 1. Switch the vehicle and all OSCC modules off.
 
-2. Plug the diagnostics tool into the ODB II connection on the vehicle. Most likely this connector will be plugged into the OSCC modules so you will have to disconnect this before attaching the diagnostics tool.![ODB II connector](images/ODB-II_connector.jpg)![ODB II connector connected](images/ODB-II_connector-connected.jpg)
+2. Plug the diagnostics tool into the OBDII connection on the vehicle. Most likely this connector will be plugged into the OSCC modules so you will have to disconnect this before attaching the diagnostics tool.![OBDII connector](images/OBDII_connector.jpg)![OBDII connector connected](images/OBDII_connector-connected.jpg)
 
 3. Switch the vehicle ignition to "ON" but do not start the ignition.
 
-4. Start up your diagnostics tool by pressing the button on the device. ![VCI ODB diagnostic tool](images/VCI-ODB-diagnostic-tool.jpg)
+4. Start up your diagnostics tool by pressing the button on the device. ![VCI OBD diagnostic tool](images/VCI-OBD-diagnostic-tool.jpg)
 
 5. Connect whatever device you are using to talk to the diagnostics tool. ![Connect device to diagnostic tool](images/Connect-device-to-diagnostic-tool.jpg)![Start up software](images/gds_startup_screen.png)
 
@@ -28,7 +28,7 @@ The first step is to make sure you correct whatever caused the hard fault in the
 
 12. Now you can disconnect the diagnostics tool and return the vehicle to a workable state. Start this process by turning the vehicle completely off.
 
-13. Remove the diagnostics tool and reconnect the ODB bus to the OSCC modules.
+13. Remove the diagnostics tool and reconnect the OBD bus to the OSCC modules.
 
 14. Switch the OSCC modules on.
 
