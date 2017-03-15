@@ -1,22 +1,29 @@
 # Assemble Sensor IO housing
 The sensor IO housing consists of three Arduino Uno boards, two CAN-BUS Shield boards and two sensor IO boards.
 
-## Parts required
-TBD Bill Of Materials will be completed soon
+## Parts list
 
-1. 14” length of 1” - Self-wrapping sleeving
-2. Wire - 20 AWG
-  * Ten 18” length strands
-    * One each of color:  white, red, Purple, blue, brown, green, grey, yellow
-    * Three black
-  * Power wires:  Black and Red
-    * 4” lengths
-    * 5" lengths
-    * 10" lengths
-    * 24" lengths
-  * Create one 28" length of blue/orange twisted pair
-    * Cut a 4" and 6" length, you will need the 18" length
-
+* 14” length of 1” - Self-wrapping sleeving
+* 18" long 20 AWG insulated copper wire (white)
+* 18" long 20 AWG insulated copper wire (red)
+* 18" long 20 AWG insulated copper wire (purple)
+* 18" long 20 AWG insulated copper wire (blue)
+* 18" long 20 AWG insulated copper wire (brown)
+* 18" long 20 AWG insulated copper wire (green)
+* 18" long 20 AWG insulated copper wire (grey)
+* 18" long 20 AWG insulated copper wire (yellow)
+* Three 18" long 20 AWG insulated copper wire (black)
+* 4" long 20 AWG insulated copper wire (black)
+* 4" long 20 AWG insulated copper wire (red)
+* 5" long 20 AWG insulated copper wire (black)
+* 5" long 20 AWG insulated copper wire (red)
+* 10" long 20 AWG insulated copper wire (black)
+* 10" long 20 AWG insulated copper wire (red)
+* 24" long 20 AWG insulated copper wire (black)
+* 24" long 20 AWG insulated copper wire (red)
+* 18" long twisted pair 20 AWG insulated copper wire (blue/orange)
+* 4" long twisted pair 20 AWG insulated copper wire (blue/orange)
+* 6" long twisted pair 20 AWG insulated copper wire (blue/orange)
 
 ## Step by Step Instructions
 
@@ -62,6 +69,9 @@ TBD Bill Of Materials will be completed soon
 [[images/prepare_to_crimp.jpg|alt="Prepare to crimp]]
 [[images/crimp.jpg|alt="Crimp]]
 [[images/connect_deutsch_connector_pins.jpg|alt="Connect Deutsch connector pins]]
+
+15. Connect the Deutsch connectors, you should hear a clicking sound when the wire is securely in the Deutsch connector.
+16. Create bypass terminator to verify splicing was done correctly
 
 
 ### Appendix 1
