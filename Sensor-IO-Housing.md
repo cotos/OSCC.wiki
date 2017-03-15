@@ -44,6 +44,25 @@ TBD Bill Of Materials will be completed soon
 [[images/sensor_housing_with_wire_to-CAN-Steering-Throttle.jpg|alt="Sensor housing wiring to CAN, Steering and Throttle]]
 
 10. Using the 4” and 6” twisted pair connect the CAN-BUS to the sensor IO boards.  Use the overview drawing in [Appendix 1](Sensor-IO-Housing#appendix-1) to wire the OSCC CAN Gateway, OSCC Steering Module and OSCC Throttle Module
+[[images/power_connections-sensorIO-CAN-BUS.png|alt="Power connections Sensor IO and CAN-BUS]]
+
+11. The red circles are the locations of the power connections to the sensor IO and CAN-BUS boards.  Refer to drawing in [Appendix 1](Sensor-IO-Housing#appendix-1).
+[[images/butt-splice_power-wires.jpg|alt="Butt splice power wires]]
+
+12. Butt splice the power wires together as shown above.  Use heat shrink tubing for insulation.
+[[images/connecting_power_wires_to_sensorIO.png|alt="Connecting power wires to Sensor IO]]
+
+13. Connecting the power wires to the sensor IO boards.
+[[images/tin_power_wires_CAN-BUS.jpg|alt="Tin power wires CAN-BUS]]
+[[images/connect_power_wires_to_CAN-BUS.jpg|alt="Connect power wires to CAN-BUS]]
+
+14. Tin the wires that will be connected to the CAN-BUS boards, connect them to the top CAN-BUS board.
+[[images/deutsch_connector_pinout_sensor_io.png|alt="Deutsch connector pinout Sensor IO]]
+[[images/deutsch_connectors_conneted_to_sensor_io.jpg|alt="Deutsch connectors connected to Sensor IO]]
+[[images/prepare_to_crimp.jpg|alt="Prepare to crimp]]
+[[images/crimp.jpg|alt="Crimp]]
+[[images/connect_deutsch_connector_pins.jpg|alt="Connect Deutsch connector pins]]
+
 
 ### Appendix 1
 
