@@ -1,4 +1,3 @@
-# Assemble Sensor IO housing
 The sensor IO housing consists of three Arduino Uno boards, two CAN-BUS Shield boards and two sensor IO boards.
 
 ## Parts list
