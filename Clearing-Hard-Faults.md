@@ -1,3 +1,23 @@
+**When you think you have a hard fault on a Kia Soul**
+
+*If you've lost power steering or are experiencing reduced engine power.*
+
+Shut everything off and follow the "Starting the System" steps in the [OSCC-operation-manual](downloads/OSCC-operation-manual.pdf)
+
+
+**Examples of hard faults**
+
+* Steering wheel light on the dash board that is persistant even after you cycle power on car
+
+* Very weak throttle, you can only get 5%
+
+* No power steering
+
+* Brake actuator keeps pumping, you will hear the pump and it never stops even after a power cycle
+
+* Steering wheel goes all the way to the right or left, that is because the OBDII connection is bad.
+
+
 **Procedure for recovering from a hard fault on a Kia Soul**
 
 If you have hard faulted your Kia Soul then you will need to follow this tutorial to reset the vehicle to a drivable state.
