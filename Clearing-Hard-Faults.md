@@ -38,6 +38,8 @@ The first step is to make sure you correct whatever caused the hard fault in the
 
 7. In the next screen select the systems which you want to analyze. You can select as many as you need, typically at least "EPS" is necessary. ![Select systems](images/gds_select_systems.png)
 
+8. At this point you can either hit "OK" or "Fault Code Searching." "OK" exposes the main menu and more functionality of the tool. However sometimes this full functionality option doesn't work very well. Thus it is recommended to just hit "Fault code searching" and go straight to fixing your fault. If you decide to just do fault code searching then you will skip step 9.
+
 8. Make sure you follow the instructions on this screen and then hit "OK". ![Connection check](images/gds_conn_check.png)
 
 9. Select "DTC Analysis" on this screen. ![Home screen](images/gds_home_screen.png)
