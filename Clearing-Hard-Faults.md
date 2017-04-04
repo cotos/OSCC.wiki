@@ -38,19 +38,21 @@ The first step is to make sure you correct whatever caused the hard fault in the
 
 7. In the next screen select the systems which you want to analyze. You can select as many as you need, typically at least "EPS" is necessary. ![Select systems](images/gds_select_systems.png)
 
-8. Make sure you follow the instructions on this screen and then hit "OK". ![Connection check](images/gds_conn_check.png)
+8. At this point you can either hit "OK" or "Fault Code Searching." "OK" exposes the main menu and more functionality of the tool. However sometimes this full functionality option doesn't work very well. Thus it is recommended to just hit "Fault code searching" and go straight to fixing your fault. If you decide to just do fault code searching then you will skip step 9.
 
-9. Select "DTC Analysis" on this screen. ![Home screen](images/gds_home_screen.png)
+9. Make sure you follow the instructions on this screen and then hit "OK". ![Connection check](images/gds_conn_check.png)
 
-10. The software should try and connect to the diagnostics tool at this point. If there is an error in connecting then try steps 1 through 9, in order, again. ![Connection initializing](images/gds_init_comm.png)![Connection fail](images/gds_conn_fail.png)
+10. Select "DTC Analysis" on this screen. ![Home screen](images/gds_home_screen.png)
 
-11. Once the connection is successful select "Erase All DTC." If the process is successful then the software should indicate this when it is finished. If there are no DTCs but there was a successful connection then there may be something else wrong with your system. ![Erase DTCs](images/gds_clear_dtc.png)
+11. The software should try and connect to the diagnostics tool at this point. If there is an error in connecting then try steps 1 through 9, in order, again. ![Connection initializing](images/gds_init_comm.png)![Connection fail](images/gds_conn_fail.png)
 
-12. Now you can disconnect the diagnostics tool and return the vehicle to a workable state. Start this process by turning the vehicle completely off.
+12. Once the connection is successful select "Erase All DTC." If the process is successful then the software should indicate this when it is finished. If there are no DTCs but there was a successful connection then there may be something else wrong with your system. ![Erase DTCs](images/gds_clear_dtc.png)
 
-13. Remove the diagnostics tool and reconnect the OBD bus to the OSCC modules.
+13. Now you can disconnect the diagnostics tool and return the vehicle to a workable state. Start this process by turning the vehicle completely off.
 
-14. Switch the OSCC modules on.
+14. Remove the diagnostics tool and reconnect the OBD bus to the OSCC modules.
+
+15. Switch the OSCC modules on.
 
 The vehicle should now be back in a workable state. Full operation including power steering and full throttle should be restored. All dash indications of an error should clear. If for some reason the vehicle is still in a hard fault then you may need to look deeper into what is causing the issue, and then repeat this process. Sometimes what looks like a hard fault is actually just a loose connection to the throttle or steering modules; which causes the car to detect an error every time it starts up.
 
